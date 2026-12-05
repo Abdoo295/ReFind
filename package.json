@@ -5,9 +5,7 @@
   "description": "ReFind - Lost & Found for Physical and Digital Assets",
   "type": "module",
   "scripts": {
-    "dev": "tsx src/server.ts",
-    "build": "tsc",
-    "start": "node dist/server.js",
+    "dev": "tsx src/local.ts",
     "lint": "tsc --noEmit"
   },
   "dependencies": {
